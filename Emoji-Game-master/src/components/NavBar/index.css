@@ -1,0 +1,63 @@
+/* Write your code here. */
+
+.nav-bar {
+  background-color: #9796f0;
+  display: flex;
+  justify-content: space-between;
+  height: 50px;
+}
+.game-title-container {
+  display: flex;
+  align-items: center;
+}
+.emoji-logo {
+  height: 20px;
+  width: 20px;
+}
+
+.emoji-game {
+  color: #ffffff;
+  font-size: 10px;
+  font-family: 'Roboto';
+  margin-left: 10px;
+  font-weight: bold;
+}
+
+.score-container {
+  display: flex;
+  align-items: center;
+  margin-right: 40px;
+}
+
+.score {
+  color: #ffffff;
+  font-size: 10px;
+  font-family: 'Roboto';
+  margin-left: 10px;
+  font-weight: bold;
+}
+.hide-score {
+  display: none;
+}
+@media screen and (min-width: 768px) {
+  .nav-bar {
+    height: 100px;
+  }
+
+  .emoji-logo {
+    height: 50px;
+    width: 50px;
+  }
+
+  .emoji-game {
+    color: #ffffff;
+    font-size: 30px;
+    margin-left: 20px;
+  }
+
+  .score {
+    color: #ffffff;
+    font-size: 30px;
+    margin-left: 20px;
+  }
+}
